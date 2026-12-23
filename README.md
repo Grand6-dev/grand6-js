@@ -1,10 +1,21 @@
+![Grand6 TypeScript client with real output](.github/assets/banner.png)
+
 # @grand6/client
+
+[![CI](https://github.com/Grand6-dev/grand6-js/actions/workflows/ci.yml/badge.svg)](https://github.com/Grand6-dev/grand6-js/actions/workflows/ci.yml)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-222c36)](LICENSE)
 
 A small TypeScript client of the [Grand6 API](https://developers.grand6.dev): GTA 6 places, safe codes, vehicles, weapons, robberies, news and map data.
 
 - Types for every address, parameter and answer, made from the OpenAPI document
 - No dependencies, runs in Node.js 20 and newer, Deno, Bun and browsers
 - Waits and tries again after a 429
+
+## Use it for
+
+- A website or app with safe codes, vehicles or places
+- A Discord or Telegram bot
+- A nightly job that copies the data into your own database
 
 ## Install
 
@@ -54,6 +65,10 @@ try {
 ```
 
 After a 429 the client waits as long as the API asks and tries again, at most twice. When the wait is longer than a minute it throws at once, with the seconds in `error.retryAfter`.
+
+![Real output of the client](.github/assets/output.png)
+
+Printed against the live API on 2026-12-23.
 
 ## Options
 

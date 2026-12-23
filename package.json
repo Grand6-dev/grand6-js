@@ -1,0 +1,51 @@
+{
+  "name": "@grand6/client",
+  "version": "1.0.0",
+  "description": "TypeScript client of the Grand6 API: GTA 6 places, safe codes, vehicles, weapons, news and map data.",
+  "keywords": [
+    "gta",
+    "gta6",
+    "gta-6",
+    "grand-theft-auto",
+    "api",
+    "client",
+    "typescript",
+    "vice-city",
+    "leonida"
+  ],
+  "homepage": "https://developers.grand6.dev",
+  "license": "MIT",
+  "author": "Grand6 (https://grand6.dev)",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "types": "node scripts/types.ts https://api.grand6.dev/v1/openapi.json",
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test \"test/*.test.ts\"",
+    "prepack": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Grand6-dev/grand6-js.git"
+  },
+  "bugs": "https://github.com/Grand6-dev/grand6-js/issues",
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  }
+}

@@ -34,7 +34,7 @@ const { data } = await grand6.get('/v1/safes', { q: 'laundry' });
 for (const safe of data) console.log(safe.name, safe.attrs?.code);
 ```
 
-It works without a key for 60 requests an hour per IP address. [Make a free key](https://developers.grand6.dev/account/keys) for a limit of your own. Keep the key on your server. Everybody who opens your page can read a key in browser code.
+It works without a key for 30 requests an hour per IP address. [Make a free key](https://developers.grand6.dev/account/keys) for a limit of your own. Keep the key on your server. Everybody who opens your page can read a key in browser code.
 
 ### One entry
 
